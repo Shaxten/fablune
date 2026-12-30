@@ -4,21 +4,21 @@
 
 **Français** · [English](#english)
 
-Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.5.0, en anglais.
+Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.6.0, en français et en anglais.
 
-### [⬇ Télécharger Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2 Go, Windows 64 bits)
+### [⬇ Télécharger Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2,1 Go, Windows 64 bits)
 
 ![Aperçu du jeu](apercu.jpg)
 
 ## Dans le jeu
 
 - **10 classes**, 24 sorts chacune et deux éléments au choix, jusqu'au niveau 100
-- **20 zones, 2 villes et un village** sur un archipel, avec plus de 100 monstres différents
-- **20 donjons**, un par zone, en quatre salles : chaque boss est invulnérable jusqu'à ce que tu brises sa garde
+- **21 zones, 2 villes et un village** sur un archipel, avec plus de 100 monstres différents
+- **22 donjons**, au moins un par zone, dont deux presque impossibles pour finir : chaque boss est invulnérable jusqu'à ce que tu brises sa garde
 - **Des familiers et des montures** dans les quatre éléments, qui te suivent partout et progressent avec toi
 - **Plus de 140 quêtes**, et des créatures nommées très difficiles à battre
 - **De l'équipement aux statistiques tirées au hasard**, des panoplies à mélanger et une forge pour les améliorer
-- **Lost Colours** : six flacons légendaires, très rares, gardés par des boss
+- **Lost Colours** : sept flacons légendaires, très rares, gardés par des boss
 - **12 métiers** pour récolter, fabriquer et améliorer ton équipement, une banque et un marché entre joueurs
 - **Les Ateliers** : fonde ta guilde, remplis ses commandes et améliore sa Maison
 - **Seul ou à plusieurs** : groupes de 6, duels, et combats des autres à regarder
@@ -39,19 +39,19 @@ Pour une nouvelle version, télécharge le fichier à nouveau : tes personnages 
 
 ## English
 
-An online role-playing game with turn-based tactical fights, in a painted storybook world. Test version 0.5.0, in English.
+An online role-playing game with turn-based tactical fights, in a painted storybook world. Test version 0.6.0, in English and French.
 
-### [⬇ Download Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2 GB, 64-bit Windows)
+### [⬇ Download Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2.1 GB, 64-bit Windows)
 
 ### In the game
 
 - **10 classes**, 24 spells each and two elements to choose from, up to level 100
-- **20 zones, 2 towns and a village** on an archipelago, with more than 100 different monsters
-- **20 dungeons**, one per zone, in four rooms: every boss is invulnerable until you break its guard
+- **21 zones, 2 towns and a village** on an archipelago, with more than 100 different monsters
+- **22 dungeons**, at least one per zone, with two nearly impossible ones at the end: every boss is invulnerable until you break its guard
 - **Familiars and mounts** in all four elements, which follow you everywhere and grow with you
 - **More than 140 quests**, and named creatures that are very hard to beat
 - **Equipment with random statistics**, sets to mix and a forge to improve them
-- **Lost Colours**: six legendary flasks, very rare, guarded by bosses
+- **Lost Colours**: seven legendary flasks, very rare, guarded by bosses
 - **12 professions** to gather, craft and improve your equipment, a bank and a market between players
 - **Ateliers**: found your guild, fill its orders and improve its House
 - **Alone or together**: groups of 6, duels, and other people's fights to watch
