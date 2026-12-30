@@ -2,7 +2,9 @@
 
 # Fablune
 
-Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.4.0, en anglais.
+**Français** · [English](#english)
+
+Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.5.0, en anglais.
 
 ### [⬇ Télécharger Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2 Go, Windows 64 bits)
 
@@ -13,7 +15,8 @@ Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un mo
 - **10 classes**, 24 sorts chacune et deux éléments au choix, jusqu'au niveau 100
 - **20 zones, 2 villes et un village** sur un archipel, avec plus de 100 monstres différents
 - **20 donjons**, un par zone, en quatre salles : chaque boss est invulnérable jusqu'à ce que tu brises sa garde
-- **Plus de 100 quêtes**, et des créatures nommées très difficiles à battre
+- **Des familiers et des montures** dans les quatre éléments, qui te suivent partout et progressent avec toi
+- **Plus de 140 quêtes**, et des créatures nommées très difficiles à battre
 - **De l'équipement aux statistiques tirées au hasard**, des panoplies à mélanger et une forge pour les améliorer
 - **Lost Colours** : six flacons légendaires, très rares, gardés par des boss
 - **12 métiers** pour récolter, fabriquer et améliorer ton équipement, une banque et un marché entre joueurs
@@ -31,3 +34,36 @@ Le site du jeu : [shaxten.github.io/fablune](https://shaxten.github.io/fablune/)
 Clic : marcher, attaquer, récolter. Molette : zoom. Échap : menu et touches.
 
 Pour une nouvelle version, télécharge le fichier à nouveau : tes personnages sont gardés sur ton ordinateur.
+
+---
+
+## English
+
+An online role-playing game with turn-based tactical fights, in a painted storybook world. Test version 0.5.0, in English.
+
+### [⬇ Download Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2 GB, 64-bit Windows)
+
+### In the game
+
+- **10 classes**, 24 spells each and two elements to choose from, up to level 100
+- **20 zones, 2 towns and a village** on an archipelago, with more than 100 different monsters
+- **20 dungeons**, one per zone, in four rooms: every boss is invulnerable until you break its guard
+- **Familiars and mounts** in all four elements, which follow you everywhere and grow with you
+- **More than 140 quests**, and named creatures that are very hard to beat
+- **Equipment with random statistics**, sets to mix and a forge to improve them
+- **Lost Colours**: six legendary flasks, very rare, guarded by bosses
+- **12 professions** to gather, craft and improve your equipment, a bank and a market between players
+- **Ateliers**: found your guild, fill its orders and improve its House
+- **Alone or together**: groups of 6, duels, and other people's fights to watch
+
+The website of the game: [shaxten.github.io/fablune/en](https://shaxten.github.io/fablune/en/). Every change is in the [patch notes](https://shaxten.github.io/fablune/en/notes.html).
+
+### How to play
+
+1. Download `Fablune.exe` and open it. There is nothing to install.
+2. Windows may show "Windows protected your PC", because the game is not signed yet. Click **More info**, then **Run anyway**.
+3. **Play alone**: play by yourself. **Play online**: play with others, when the server is open.
+
+Click: walk, attack, gather. Wheel: zoom. Esc: menu and keys.
+
+For a new version, download the file again: your characters are kept on your computer.
