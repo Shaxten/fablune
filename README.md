@@ -4,7 +4,7 @@
 
 **Français** · [English](#english)
 
-Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.6.0, en français et en anglais.
+Un jeu de rôle en ligne avec des combats tactiques au tour par tour, dans un monde de livre illustré. Version de test 0.6.1, en français et en anglais.
 
 ### [⬇ Télécharger Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2,1 Go, Windows 64 bits)
 
@@ -39,7 +39,7 @@ Pour une nouvelle version, télécharge le fichier à nouveau : tes personnages 
 
 ## English
 
-An online role-playing game with turn-based tactical fights, in a painted storybook world. Test version 0.6.0, in English and French.
+An online role-playing game with turn-based tactical fights, in a painted storybook world. Test version 0.6.1, in English and French.
 
 ### [⬇ Download Fablune.exe](https://github.com/Shaxten/fablune/releases/latest/download/Fablune.exe) (2.1 GB, 64-bit Windows)
 
